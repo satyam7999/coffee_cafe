@@ -81,6 +81,7 @@ export default function HeroSection() {
           >
             <Link href="/menu">
               <MagneticButton
+                as="div"
                 cursorType="explore"
                 className="px-8 py-4 rounded-full bg-gradient-to-r from-caramel via-caramel-light to-amberWarm hover:brightness-110 text-cream font-semibold text-xs tracking-widest uppercase shadow-[0_10px_30px_rgba(110,52,37,0.5)] border border-amberWarm/40 flex items-center gap-3 group"
               >
@@ -91,6 +92,7 @@ export default function HeroSection() {
 
             <Link href="/order">
               <MagneticButton
+                as="div"
                 cursorType="order"
                 className="px-8 py-4 rounded-full bg-coffee-medium/40 hover:bg-coffee-medium/80 border border-beigeSoft/30 text-cream font-medium text-xs tracking-widest uppercase backdrop-blur-md transition-colors"
               >

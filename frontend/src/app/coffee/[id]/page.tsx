@@ -116,7 +116,7 @@ export default function CoffeeDetailPage() {
 
             {/* Order CTA */}
             <Link href={`/order?item=${product.id}`} className="w-full">
-              <MagneticButton cursorType="order" className="w-full">
+              <MagneticButton as="div" cursorType="order" className="w-full">
                 <div className="w-full py-4 rounded-2xl bg-gradient-to-r from-caramel via-caramel-light to-amberWarm hover:brightness-110 text-cream font-bold text-sm tracking-widest uppercase shadow-lg flex items-center justify-center gap-3">
                   <ShoppingBag className="h-5 w-5" />
                   <span>ORDER THIS BREW NOW ({product.price})</span>

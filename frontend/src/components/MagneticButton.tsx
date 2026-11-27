@@ -3,19 +3,28 @@
 import React, { useRef, useEffect } from "react";
 import gsap from "gsap";
 
-interface MagneticButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+interface MagneticButtonProps {
   children: React.ReactNode;
   className?: string;
   cursorType?: "button" | "order" | "explore";
+  as?: "button" | "div";
+  type?: "button" | "submit" | "reset";
+  onClick?: React.MouseEventHandler<HTMLElement>;
+  disabled?: boolean;
+  "aria-label"?: string;
 }
 
 export default function MagneticButton({
   children,
   className = "",
   cursorType = "button",
-  ...props
+  as = "button",
+  type = "button",
+  onClick,
+  disabled,
+  "aria-label": ariaLabel,
 }: MagneticButtonProps) {
-  const buttonRef = useRef<HTMLButtonElement>(null);
+  const buttonRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const button = buttonRef.current;
@@ -58,12 +67,29 @@ export default function MagneticButton({
     };
   }, []);
 
+  if (as === "div") {
+    return (
+      <div
+        ref={buttonRef as React.RefObject<HTMLDivElement>}
+        data-cursor={cursorType}
+        onClick={onClick}
+        aria-label={ariaLabel}
+        className={`relative inline-flex items-center justify-center transition-all duration-300 ${className}`}
+      >
+        {children}
+      </div>
+    );
+  }
+
   return (
     <button
-      ref={buttonRef}
+      ref={buttonRef as React.RefObject<HTMLButtonElement>}
+      type={type}
+      onClick={onClick}
+      disabled={disabled}
+      aria-label={ariaLabel}
       data-cursor={cursorType}
       className={`relative inline-flex items-center justify-center transition-all duration-300 ${className}`}
-      {...props}
     >
       {children}
     </button>

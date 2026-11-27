@@ -246,14 +246,13 @@ function OrderContent() {
                 <span className="text-xl text-gradient-gold">₹{calculateTotal()}</span>
               </div>
 
-              <MagneticButton cursorType="order" className="w-full">
-                <button
-                  onClick={handleCheckout}
-                  className="w-full py-4 rounded-xl bg-gradient-to-r from-caramel via-caramel-light to-amberWarm hover:brightness-110 text-cream font-bold text-xs tracking-widest uppercase shadow-lg flex items-center justify-center gap-2"
-                >
-                  <span>TRANSMIT ORDER TO BARISTA</span>
-                  <ArrowRight className="h-4 w-4" />
-                </button>
+              <MagneticButton
+                cursorType="order"
+                onClick={handleCheckout}
+                className="w-full py-4 rounded-xl bg-gradient-to-r from-caramel via-caramel-light to-amberWarm hover:brightness-110 text-cream font-bold text-xs tracking-widest uppercase shadow-lg flex items-center justify-center gap-2"
+              >
+                <span>TRANSMIT ORDER TO BARISTA</span>
+                <ArrowRight className="h-4 w-4" />
               </MagneticButton>
             </div>
           )}

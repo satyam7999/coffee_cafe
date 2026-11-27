@@ -161,9 +161,9 @@ export default function Footer() {
         <div className="pt-8 border-t border-caramel/15 flex flex-col sm:flex-row justify-between items-center text-xs font-mono text-beigeSoft/50 gap-4">
           <span>© 2026 COFFEE CAFÉ. All Rights Reserved.</span>
           <div className="flex gap-6">
-            <a href="#" className="hover:text-beigeSoft transition-colors">PRIVACY POLICY</a>
-            <a href="#" className="hover:text-beigeSoft transition-colors">TERMS OF SERVICE</a>
-            <a href="#" className="hover:text-beigeSoft transition-colors">BARISTA CAREERS</a>
+            <Link href="/story" className="hover:text-beigeSoft transition-colors">OUR STORY</Link>
+            <Link href="/menu" className="hover:text-beigeSoft transition-colors">MENU</Link>
+            <Link href="/contact" className="hover:text-beigeSoft transition-colors">BARISTA CAREERS</Link>
           </div>
         </div>
       </div>

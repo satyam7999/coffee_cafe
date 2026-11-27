@@ -24,6 +24,7 @@ const fontScript = Great_Vibes({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://coffeecafe.com"),
   title: "Coffee Café — Crafted Coffee. Unforgettable Moments.",
   description: "Experience artisanal micro-lot roasts, velvety espresso extractions, and slow morning coffee culture at Coffee Café in Gwalior, MP.",
   keywords: ["coffee cafe", "specialty coffee", "gwalior cafe", "espresso bar", "artisanal roastery", "cold brew"],

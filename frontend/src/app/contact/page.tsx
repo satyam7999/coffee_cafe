@@ -151,10 +151,12 @@ export default function ContactPage() {
                 />
               </div>
 
-              <MagneticButton cursorType="button" className="w-full">
-                <div className="w-full py-4 rounded-xl bg-gradient-to-r from-caramel via-caramel-light to-amberWarm hover:brightness-110 text-cream font-bold text-xs tracking-widest uppercase shadow-lg text-center">
-                  CONFIRM RESERVATION REQUEST
-                </div>
+              <MagneticButton
+                type="submit"
+                cursorType="button"
+                className="w-full py-4 rounded-xl bg-gradient-to-r from-caramel via-caramel-light to-amberWarm hover:brightness-110 text-cream font-bold text-xs tracking-widest uppercase shadow-lg text-center"
+              >
+                CONFIRM RESERVATION REQUEST
               </MagneticButton>
             </form>
           )}

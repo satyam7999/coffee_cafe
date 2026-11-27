@@ -120,6 +120,7 @@ export default function Navbar() {
           <div className="flex items-center gap-4">
             <Link href="/order" className="hidden sm:block">
               <MagneticButton
+                as="div"
                 cursorType="order"
                 className="px-6 py-2.5 rounded-full bg-gradient-to-r from-caramel to-amberWarm hover:from-caramel-light hover:to-caramel text-cream text-xs font-semibold tracking-wider uppercase shadow-[0_4px_20px_rgba(110,52,37,0.4)] border border-amberWarm/30 flex items-center gap-2 group"
               >

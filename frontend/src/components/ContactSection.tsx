@@ -72,7 +72,7 @@ export default function ContactSection() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <MagneticButton cursorType="button">
+            <MagneticButton as="div" cursorType="button">
               <div className="px-8 py-4 rounded-full bg-gradient-to-r from-caramel via-caramel-light to-amberWarm hover:brightness-110 text-cream font-semibold text-xs tracking-widest uppercase shadow-lg flex items-center gap-3">
                 <Navigation className="h-4 w-4" />
                 <span>GET DIRECTIONS</span>
